@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Tic Tac Toe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1>NEON<span class="highlight">TAC</span>TOE</h1>
+            <p id="status-message">Connecting to server...</p>
+        </header>
+
+        <div id="setup-screen" class="screen active">
+            <button id="connect-btn" class="glass-btn">Find Match</button>
+        </div>
+
+        <div id="game-screen" class="screen hidden">
+            <div class="players">
+                <div id="player-me" class="player-badge">You: <span id="my-role">-</span></div>
+                <div id="player-opponent" class="player-badge">Opponent: <span id="opp-role">-</span></div>
+            </div>
+            
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+
+            <div id="game-controls" class="hidden mt-20">
+                <button id="rematch-btn" class="glass-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
